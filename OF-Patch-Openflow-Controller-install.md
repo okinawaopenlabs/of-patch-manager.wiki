@@ -22,7 +22,7 @@ You will need the following installed in your environment that runs ofc:
     sudo pip install httplib2  
     sudo pip install unirest  
 
-####Download OF-Patch Controller sources
+####Download OF-Patch OpenFlow Controller sources
 
     cd /tmp  
     git clone https://github.com/okinawaopenlabs/of-patch-openflow-controller.git  
