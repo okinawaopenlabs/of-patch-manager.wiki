@@ -5,8 +5,8 @@ Note:The installation of the OF-Patch GUI is not required.
 ##Install OF-Patch GUI  
 
     cd /tmp  
-    git clone git://github.com/of-patch-gui  
-    sudo cp -rp  /tmp//of-patch-gui/ofc/ /var/www/html  
+    git clone https://github.com/okinawaopenlabs/of-patch-gui.git  
+    sudo cp -rp  /tmp/of-patch-gui/ofc/ /var/www/html  
 
 ####Modify config file
 
