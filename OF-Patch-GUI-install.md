@@ -1,6 +1,7 @@
 * * *
 
-Note:The installation of the OF-Patch GUI is not required.
+_Note:_  
+The installation of the OF-Patch GUI is not required.  
 
 ##Install OF-Patch GUI  
 
@@ -32,5 +33,5 @@ and check the following message is output:
 
     OF-PATCH :DEBUG  : OF-Patch GUI VERSION = x.x.x  
 
-Note:  
+_Note:_  
 * **x.x.x** is current OF-Patch GUI version.  
