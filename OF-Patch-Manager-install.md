@@ -16,7 +16,7 @@
 ####Download OF-Patch sources
 
     cd /tmp  
-    git clone git://github.com/of-patch  
+    git clone https://github.com/okinawaopenlabs.git  
 
 
 ##Set up OrientDB
