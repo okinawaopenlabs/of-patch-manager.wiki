@@ -67,5 +67,5 @@ Check the following message is output:
 
     [DEBUG]  OF-PATCH CONTROLLER VERSION = x.x.x  
 
-Note:  
+_Note:_  
 **x.x.x** is current OF-Patch Openflow controller version.  
