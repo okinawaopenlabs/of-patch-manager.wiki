@@ -1,0 +1,36 @@
+* * *
+
+Note:The installation of the OF-Patch GUI is not required.
+
+##Install OF-Patch GUI  
+
+    cd /tmp  
+    git clone git://github.com/of-patch-gui  
+    sudo cp -rp  /tmp//of-patch-gui/ofc/ /var/www/html  
+
+####Modify config file
+
+`sudo vi /var/www/html/ofc/ryu/ctrl/ofp/common/Definition.js`  
+
+Edit as follows:  
+
+    var OFPM_URL = "http://<your_ip_address>:18080/ofpm";  
+
+Note:  
+*\<your_ip_address\>* depends on the environment.
+
+####Operation check
+
+In your web browser, go to "*http://\<your_ip_address\>*".  
+
+Note:  
+*\<your_ip_address\>* depends on the environment.  
+
+Open the console log screen[*(How to open the console log window)*](https://developer.chrome.com/devtools/docs/console),   
+and check the following message is output:  
+
+
+    OF-PATCH :DEBUG  : OF-Patch GUI VERSION = x.x.x  
+
+Note:  
+* **x.x.x** is current OF-Patch GUI version.  
