@@ -13,10 +13,10 @@
 
 `sudo apt-get install openjdk-7-jdk`  
 
-####Download OF-Patch sources
+####Download OF-Patch Manager sources
 
     cd /tmp  
-    git clone https://github.com/okinawaopenlabs.git  
+    git clone https://github.com/okinawaopenlabs/of-patch-manager.git  
 
 
 ##Set up OrientDB
