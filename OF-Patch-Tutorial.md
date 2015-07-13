@@ -7,9 +7,20 @@
 This figure shows OF-Patch configuration example.  
 In this tutorial, we make the same configuration as this figure.
 
+##Set up Virtual Machine and import Virtual Machine Image  
+
+VM image that has finished installation of OF-Patch can be found here.  
+* [Virtual Machine Image(zipped)](https://sourceforge.net/projects/of-patch/files/vmimage/)  
+
+Important:  
+For this VM image, the user name is 'ofpacth' with password 'ofpacth'.  
+
 ##Network Configuration
 
 ##Install mininet  
+
+Note:  
+If you use VM image of previous section,this section is not neccessary.  
 
 You need mininet to use OpenFlow controller.  
 <!--
@@ -19,6 +30,7 @@ mininetをインストールします。）
     cd /tmp  
     git clone git://github.com/mininet/mininet  
     sudo mininet/util/install.sh -a
+
 
 ##Run mininet
 
