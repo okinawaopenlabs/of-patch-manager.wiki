@@ -12,14 +12,14 @@ In this tutorial, we make the same configuration as this figure.
 VM image that has finished installation of OF-Patch can be found here.  
 * [Virtual Machine Image(zipped)](https://sourceforge.net/projects/of-patch/files/vmimage/)  
 
-Important:  
+_Important:_  
 For this VM image, the user name is 'ofpacth' with password 'ofpacth'.  
 
 ##Network Configuration
 
 ##Install mininet  
 
-Note:  
+_Note:_  
 If you use VM image of previous section,this section is not neccessary.  
 
 You need mininet to use OpenFlow controller.  
@@ -79,7 +79,7 @@ We will register the devices information as a previous figure.
 
 `./register_devices.sh`  
 
-Note:  
+_Note:_  
 The content was as follows.  
 See [[Device_mng]] for more information.  
 <!--
@@ -101,7 +101,7 @@ We will register the port of each devices.
 -->
 `./register_ports.sh`  
 
-Note:  
+_Note:_  
 The content was as follows.  
 See [[Port]] for more information.  
 <!--
@@ -133,7 +133,7 @@ We will register the connection information for the port of the registered devic
 
 `./register_connection_information.sh`  
 
-Note:  
+_Note:_  
 The content was as follows.  
 See [[Connect]] for more information.  
 <!--
@@ -155,7 +155,7 @@ Database setting is now complete.
 
 In your web browser, go to "*http://\<your_ip_address\>*".  
 
-Note:  
+_Note:_  
 *\<your_ip_address\>* depends on the environment.  
   
   
@@ -185,7 +185,8 @@ Not registed anything to the flow table.
      cookie=0x0, duration=33.747s, table=0, n_packets=23, n_bytes=1806, priority=200 actions=drop
     
 
-Note:When checking flow table, you must specify "OpenFlow 13".
+_Note:_  
+When checking flow table, you must specify "OpenFlow 13".
 <!--
 （Note:フロー情報を確認する際はOpenFlow13を指定する必要があることに注意してください。）  
 -->
