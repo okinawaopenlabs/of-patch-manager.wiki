@@ -45,7 +45,7 @@ Add the following line in "\<users\>" section.
 
     <user name="admin" password="admin" resources="*"/>  
 
-Note:  
+_Note:_  
 You can use another name ***"admin"*** and password ***"admin"***.  
 If you changed it, you should use same parameter in "ofpm.properties".
 
@@ -70,7 +70,7 @@ Edit as follows:
     orientdb> disconnect  
     orientdb> connect remote:<your ip address>/of-patch admin admin  
 
-Note:  
+_Note:_  
 **your ip address** can change your ip address.
 
     orientdb> import database /tmp/of-patch-manager/tools/ofpm_empty_orientdb.export.gz -preserveClusterIDs=true  
@@ -104,7 +104,7 @@ Edit as follows:
     db.user=admin  
     db.password=admin  
 
-Note:  
+_Note:_  
 ***db.user*** and ***db.password*** are must to be same parameter in "/opt/orientdb/config/orientdb-server-config.xml".
 
 ####Make directory for ofpmlog
@@ -163,5 +163,5 @@ Check  the following message is output:
 
     [DEBUG] DeviceBusinessImpl - OF-Patch manager version = x.x.x  
 
-Note:  
+_Note:_  
 **x.x.x** is current OF-Patch manager version.        
