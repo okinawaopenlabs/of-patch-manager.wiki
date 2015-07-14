@@ -18,6 +18,8 @@ _Important:_
 When you import this VM image, "Network" configuration is as follows:
 
 ![VirtualBox_NIC](https://github.com/okinawaopenlabs/of-patch-manager/blob/master/commons/img/virtualbox_nic.png)
+(Attatched to: Bridge adapter)  
+
 
 If you install yourself(not use this VM image), please refer to following page.  
 
