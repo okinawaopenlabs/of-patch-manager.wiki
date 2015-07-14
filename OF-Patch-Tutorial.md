@@ -13,9 +13,11 @@ VM image that has finished installation of OF-Patch can be found here.
 * [Virtual Machine Image(tar.gz)](https://sourceforge.net/projects/of-patch/files/vmimage/)  
 
 _Important:_  
-* This can be import into virtualbox.
-When you import this VM image, "Network" configuration is as follows:
 * For this VM image, the user name is 'ofpacth' with password 'ofpacth'.  
+* This can be import into virtualbox.  
+When you import this VM image, "Network" configuration is as follows:
+
+![VirtualBox_NIC](https://github.com/okinawaopenlabs/of-patch-manager/blob/master/commons/img/virtualbox_nic.png)
 
 If you install yourself(not use this VM image), please refer to following page.  
 
@@ -37,9 +39,9 @@ _Note:_
 *\<your_ip_address\>* depends on the environment.  
 
 * Run mininet  
-    cd ~/mininet  
-    sudo python mininet_3sw4host_topo.py  
   
+`cd ~/mininet`  
+`sudo python mininet_3sw4host_topo.py`  
   
 In your web browser, go to "*http://\<your_ip_address\>*".  
   
