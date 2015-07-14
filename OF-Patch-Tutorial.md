@@ -13,7 +13,8 @@ VM image that has finished installation of OF-Patch can be found here.
 * [Virtual Machine Image(zipped)](https://sourceforge.net/projects/of-patch/files/vmimage/)  
 
 _Important:_  
-For this VM image, the user name is 'ofpacth' with password 'ofpacth'.  
+* This can be import into virtualbox.  
+* For this VM image, the user name is 'ofpacth' with password 'ofpacth'.  
 
 ##Network Configuration
 
@@ -156,8 +157,8 @@ Database setting is now complete.
 In your web browser, go to "*http://\<your_ip_address\>*".  
 
 _Note:_  
-*\<your_ip_address\>* depends on the environment.  
-  
+* *\<your_ip_address\>* depends on the environment.  
+* If you use VM image of previous section, *\<your_ip_address\>* is **192.168.1.48**.  
   
 ![GUI_初期状態](https://raw.githubusercontent.com/ool-hirahara/of-patch-manager/master/commons/img/GUI_1.png)
 
