@@ -17,7 +17,7 @@ _Important:_
 When you import this VM image, "Network" configuration is as follows:
 * For this VM image, the user name is 'ofpacth' with password 'ofpacth'.  
 
-If you install yourself, please refer to following page.  
+If you install yourself(not use this VM image), please refer to following page.  
 
 * [[Install yourself]]
 
