@@ -11,6 +11,7 @@
 **Getting Started**
 
 * [[OF Patch tutorial]]
+* [[Install yourself]]
 
 **API Reference**
 
