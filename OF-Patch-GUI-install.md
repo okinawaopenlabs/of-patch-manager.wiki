@@ -24,12 +24,11 @@ Note:
 
 In your web browser, go to "*http://\<your_ip_address\>*".  
 
-Note:  
+_Note:_  
 *\<your_ip_address\>* depends on the environment.  
 
 Open the console log screen[*(How to open the console log window)*](https://developer.chrome.com/devtools/docs/console),   
 and check the following message is output:  
-
 
     OF-PATCH :DEBUG  : OF-Patch GUI VERSION = x.x.x  
 
