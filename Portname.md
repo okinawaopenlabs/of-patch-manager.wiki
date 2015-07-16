@@ -24,6 +24,8 @@
 
 * * *
 #####Request parameters（DELETE）
+※None parameter
+
 * * *
 #####Request sample（POST）
 `http://127.0.0.1:18080/ofpm/device_mng/port/NETGEAR_GS116_HUB01/Port1`  
