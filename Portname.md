@@ -11,7 +11,7 @@
 |Method name|Description|
 |---|---|
 |PUT|ポートの更新|
-|GET|ポートの削除|
+|DELETE|ポートの削除|
 
 * * *
 #####Request parameters（PUT）  
