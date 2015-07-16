@@ -31,7 +31,7 @@
 |　　　portName|ポート名||
 |　　　portNumber|ポート番号||
 |　deviceName|デバイス名||
-|　deviceType|ポート名★デバイスタイプの間違い？||
+|　deviceType|デバイスタイプ||
 |links|-||
 |　deviceName|デバイス名||
 |　portName|ポート名||
