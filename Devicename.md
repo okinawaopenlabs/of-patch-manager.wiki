@@ -25,7 +25,7 @@
 |Parameter Name|Value|Description|
 |---|---|---|
 |deviceName|デバイス名を指定||
-|deviceTpye|"以下のデバイスタイプを指定<br>・Spine<br>・Leaf<br>・Switch<br>・Server "|・SpineSWの場合<br>・LeafSWの場合<br>・構成SWの場合<br>・SW外機器類の場合"|
+|deviceTpye|以下のデバイスタイプを指定<br>・Spine<br>・Leaf<br>・Switch<br>・Server |<br>・SpineSWの場合<br>・LeafSWの場合<br>・構成SWの場合<br>・SW外機器類の場合|
 |datapathId|SWのdatapath_id(16桁)を指定||
 |ofcIp|OF-Patch OpenFlow Controller IPアドレスを指定||
 
