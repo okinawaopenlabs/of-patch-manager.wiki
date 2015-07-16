@@ -19,7 +19,7 @@
 |Parameter Name|Value|Description|
 |---|---|---|
 |deviceName|デバイス名を指定||
-|deviceTpye|デバイスタイプを指定||
+|deviceType|デバイスタイプを指定||
 |datapathId|SWのdatapath_idを指定||
 |ofcIp|対象機器を管理しているofcのIpアドレス情報||
 
