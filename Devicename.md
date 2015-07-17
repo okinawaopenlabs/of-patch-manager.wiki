@@ -37,6 +37,10 @@
 #####Request sample（GET）
 `http://127.0.0.1:18080/ofpm/device_mng/NETGEAR_GS116_HUB01`  
 
+* * *
+#####Request sample（PUT）  
+`http://127.0.0.1:18080/ofpm/device_mng/NETGEAR_GS116_HUB01`  
+
     {  
       'deviceName':'NETGEAR_GS116_HUB02',  
       'deviceType':'Switch',  
@@ -44,9 +48,6 @@
       'ofcIp':''  
     }
 
-* * *
-#####Request sample（PUT）  
-`http://127.0.0.1:18080/ofpm/device_mng/NETGEAR_GS116_HUB01`  
 
 #####Request sample（DELETE）  
 `http://127.0.0.1:18080/ofpm/device_mng/NETGEAR_GS116_HUB01`  
