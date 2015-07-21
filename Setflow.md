@@ -15,10 +15,10 @@
 
 |Parameter Name|Value|Description|
 |---|---|---|
-|dpid|||
-|inPort|||
-|srcmac|||
-|dstMac|||
+|dpid|SWのdatapath_id(16桁)を指定||
+|inPort|対象ポート番号を指定||
+|srcmac|宛先MACを指定||
+|dstMac|送先MACを指定||
 
 * * *
 #####Request sample（POST）
