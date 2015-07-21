@@ -94,7 +94,7 @@ _Note:_
     cd /var/lib/tomcat7/webapps/ofpm/  
     sudo jar xvf of-patch-manager.war  
 
-####Modify ofpm.properties
+####Modify config file  
 `sudo vi /var/lib/tomcat7/webapps/ofpm/WEB-INF/classes/ofpm.properties`  
 
 Edit as follows:  
@@ -112,7 +112,7 @@ _Note:_
     sudo mkdir /var/log/ofpm  
     sudo chown tomcat7.tomcat7 /var/log/ofpm  
 
-##Configuring Apache and Tomcat
+##Configure Apache and Tomcat
 
 Create "ofpm.conf" as follows:
 
