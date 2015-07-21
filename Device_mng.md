@@ -19,9 +19,9 @@
 |Parameter Name|Value|Description|
 |---|---|---|
 |deviceName|デバイス名を指定||
-|deviceType|デバイスタイプを指定||
-|datapathId|SWのdatapath_idを指定||
-|ofcIp|対象機器を管理しているofcのIpアドレス情報||
+|deviceType|以下のデバイスタイプを指定<br>・Spine<br>・Leaf<br>・Switch<br>・Server|<br>・SpineSWの場合<br>・LeafSWの場合<br>・構成SWの場合<br>・SW外機器類の場合|
+|datapathId|SWのdatapath_id(16桁)を指定|OpenFlow制御対象SWの場合は必須|
+|ofcIp|OF-Patch OpenFlow Controller IPアドレスを指定|OpenFlow制御対象SWの場合は必須|
 
 * * *
 #####Request parameters（GET）			
@@ -34,8 +34,8 @@
     {  
       'deviceName':'NETGEAR_GS116_HUB01',  
       'deviceType':'Switch',  
-      'datapathId':'',  
-      'ofcIp':''  
+      'datapathId':'0000001432086945',  
+      'ofcIp':'127.0.0.1:28080'  
     }
 
 * * *
@@ -46,7 +46,7 @@
 #####Response（POST）
 |Parameter name|Value|Description|
 |---|---|---|
-|status|HTTPステータスコード|○|応答される値については別シート参照|
+|status|HTTPステータスコード|○| |
 |message|HTTPメッセージ||エラーメッセージが格納される。|
 
 * * *
