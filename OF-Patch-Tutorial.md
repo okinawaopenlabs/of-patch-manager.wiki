@@ -111,8 +111,8 @@ Please make sure that the "Success" is displayed.
 <!--
 （「Success」が表示されたら成功です。）  
 -->
-Try ping from host1 to host4 again.
-It does success.  
+Try ping from host1 to host4 again.  
+It worked this time.  
 <!--
 （ここで、ふたたびhost1からhost4にpingを打ちます。  
 　今度はpingが通りました。  ）
