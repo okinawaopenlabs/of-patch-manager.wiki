@@ -18,7 +18,7 @@
 |---|---|---|
 |portName|ポート名を指定||
 |portNumber|ポート番号を指定||
-|band|帯域幅情報を指定<br>・10Gbps<br>・1GBps||
+|band|帯域幅情報を指定<br>・10Gbps<br>・1GBps|<br>・Spine-Leaf間は10Gbpsを指定<br>・Leaf-他機器間は1Gbpsを指定|
 
 * * *
 #####Request sample（POST）
