@@ -40,14 +40,13 @@
 
 * * *
 #####Request sample（GET）
-`http://127.0.0.1:18080/ofpm/logical_topology?deviceNames=CENTEC_V350 SW_03&tokenId=aaa`    
+`http://127.0.0.1:18080/ofpm/logical_topology?deviceNames=CENTEC_V350 SW_03`    
 * * *
 
 #####Request sample（PUT） 
 `http://127.0.0.1:18080/ofpm/logical_topology`  
  
     {  
-       tokenId:"aaa",  
        nodes: [	
            {  
                "ports": [  
