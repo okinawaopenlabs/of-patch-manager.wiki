@@ -15,14 +15,14 @@
 
     ryu-manager --version  
 
-####Install package(for OFC)  
+####Install package(for OF-Patch Openflow Controller)  
 
 You will need the following installed in your environment that runs ofc:  
 
     sudo pip install httplib2  
     sudo pip install unirest  
 
-##Install ofc  
+##Install OF-Patch Openflow Controller  
 
     cd /tmp
     git clone https://github.com/okinawaopenlabs/of-patch-openflow-controller.git  
@@ -53,7 +53,7 @@ Edit as follows:
   
     sudo update-rc.d ofp-ofc-ryu defaults    
 
-####Make directory for ofclog  
+####Make directory for OF-Patch Openflow Controller log  
 
     sudo mkdir /var/log/ofp-ofc-ryu  
 
