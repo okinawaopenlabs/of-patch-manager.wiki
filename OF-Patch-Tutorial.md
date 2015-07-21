@@ -21,7 +21,7 @@ When you import this VM image, "Network" configuration is as follows:
 (Attatched to: Bridge Adapter)  
 
 
-If you install yourself(not use this VM image), please refer to following page.  
+If you install yourself, please refer to following page(not use this VM image).  
 
 * [[Install yourself]]
 
@@ -175,10 +175,7 @@ If you check the flow, it is off what had been previously registered.
 -->
     mininet> dpctl dump-flows --protocol OpenFlow13
     *** spine1 ------------------------------------------------------------------------
-    OFPST_FLOW reply (OF1.3) (xid=0x2):
-     cookie=0x0, duration=273.785s, table=0, n_packets=6, n_bytes=532, idle_timeout=65535, priority=800,in_port=1,dl_src=00:00:00:00:00:03 actions=output:2
-     cookie=0x0, duration=276.472s, table=0, n_packets=3, n_bytes=126, idle_timeout=65535, priority=800,in_port=1,dl_src=00:00:00:00:00:01 actions=output:2
-     cookie=0x0, duration=275.237s, table=0, n_packets=7, n_bytes=574, idle_timeout=65535, priority=800,in_port=2,dl_src=00:00:00:00:00:02 actions=output:1
+    OFPST_FLOW reply (OF1.3) (xid=0x2):  
      cookie=0x0, duration=23743.468s, table=0, n_packets=16, n_bytes=1248, priority=200 actions=drop
     *** leaf1 ------------------------------------------------------------------------
     OFPST_FLOW reply (OF1.3) (xid=0x2):
