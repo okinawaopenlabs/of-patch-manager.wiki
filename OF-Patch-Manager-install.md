@@ -95,9 +95,9 @@ _Note:_
     sudo jar xvf of-patch-manager.war  
 
 ####Modify config file  
-`sudo vi /var/lib/tomcat7/webapps/ofpm/WEB-INF/classes/ofpm.properties`  
+If you change OrientDB configuration, please refer to following steps.  
 
-Edit as follows:  
+`sudo vi /var/lib/tomcat7/webapps/ofpm/WEB-INF/classes/ofpm.properties`  
 
     db.url=jdbc:orient:plocal:/opt/orientdb/databases/of-patch  
     db.driver=com.orientechnologies.orient.jdbc.OrientJdbcDriver  
@@ -129,6 +129,9 @@ Create "ofpm.conf" as follows:
         </Location>  
       </VirtualHost>  
 
+
+Modify "000-default.conf" as follows:  
+
 `sudo vi /etc/apache2/sites-available/000-default.conf`  
 
 Edit as follows:  
@@ -144,11 +147,11 @@ Edit as follows:
     sudo a2ensite ofpm  
     sudo service apache2 restart  
 
-    cd /var/lib/tomcat7/conf  
-    sudo vi server.xml  
+    sudo vi /var/lib/tomcat7/conf/server.xml  
 
 Edit as follows:
 
+    #<Connector port="8009" protocol="AJP/1.3" redirectPort="8443" />  
     <Connector port="18009" protocol="AJP/1.3" redirectPort="8443" />  
 
 `sudo service tomcat7 restart`  
