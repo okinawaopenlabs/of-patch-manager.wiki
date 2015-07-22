@@ -22,10 +22,10 @@ Note:
 
 ####Operation check
 
-In your web browser, go to "*http://\<your_ip_address\>*".  
+In your web browser, go to "*http://\<of-patch_manager_address\>*".  
 
 _Note:_  
-*\<your_ip_address\>* depends on the environment.  
+*\<of-patch_manager_address\>* depends on the environment.  
 
 Open the console log screen[*(How to open the console log window)*](https://developer.chrome.com/devtools/docs/console),   
 and check the following message is output:  
