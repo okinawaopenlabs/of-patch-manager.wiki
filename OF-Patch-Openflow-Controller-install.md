@@ -39,6 +39,7 @@ You will need the following installed in your environment that runs ofc:
     sudo cp -rp /tmp/of-patch-openflow-controller/ofp_ofc_ryu/ /usr/local/lib/  
 
 ####Modify config file  
+If you change OF Patch Openflow Controller configuration, please refer to following steps.  
 
 `sudo vi /usr/local/lib/ofp_ofc_ryu/conf/ofp-ofc.conf`  
 
@@ -53,6 +54,9 @@ Edit as follows:
 
     sudo cp /usr/local/lib/ofp_ofc_ryu/bin/ofp-ofc-ryu /etc/init.d  
     sudo chmod 755 /etc/init.d/ofp-ofc-ryu  
+
+If you change OF Patch Openflow Controller init file configuration, please refer to following steps.  
+
     sudo vi /etc/init.d/ofp-ofc-ryu  
 
 Edit as follows:  
@@ -61,7 +65,7 @@ Edit as follows:
     WSGI_HOST="localhost"  
     APPDIR=/usr/local/lib/ofp_ofc_ryu  
   
-    sudo update-rc.d ofp-ofc-ryu defaults    
+    sudo update-rc.d ofp-ofc-ryu defaults  
 
 ####Make directory for OF-Patch Openflow Controller log  
 
