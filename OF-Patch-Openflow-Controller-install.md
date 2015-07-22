@@ -2,10 +2,13 @@
 
 ##Prerequisites
 
-####Install ryu  
+####Install python  
 
     sudo apt-get install python-pip  
     sudo apt-get install libxml2-dev libxslt-dev python-dev zlib1g-dev  
+
+####Install ryu  
+
     sudo pip install lxml  
     sudo pip install paramiko
     sudo pip install -U six
@@ -14,6 +17,13 @@
 ####Operation check  
 
     ryu-manager --version  
+
+Check the following message is output:  
+
+    ryu-manager x.xx  
+
+_Note:_  
+**x.xx** is current ryu version.  
 
 ####Install package(for OF-Patch Openflow Controller)  
 
