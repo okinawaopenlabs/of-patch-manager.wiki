@@ -43,14 +43,14 @@
 |Parameter name|Value|Description|
 |---|---|---|
 |status|HTTPステータスコード||
-|nessage|HTTPメッセージ|エラーメッセージが格納される。|
+|message|HTTPメッセージ|エラーメッセージが格納される。|
 
 * * *
 #####Response（DELETE）
 |Parameter name|Value|Description|
 |---|---|---|
 |status|HTTPステータスコード||
-|nessage|HTTPメッセージ|エラーメッセージが格納される。|
+|message|HTTPメッセージ|エラーメッセージが格納される。|
 
 * * *
 #####Response sample（POST）
