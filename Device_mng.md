@@ -46,7 +46,7 @@
 #####Response（POST）
 |Parameter name|Value|Description|
 |---|---|---|
-|status|HTTPステータスコード|○| |
+|status|HTTPステータスコード|| |
 |message|HTTPメッセージ||エラーメッセージが格納される。|
 
 * * *
