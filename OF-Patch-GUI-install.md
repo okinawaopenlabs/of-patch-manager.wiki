@@ -15,10 +15,10 @@ The installation of the OF-Patch GUI is not required.
 
 Edit as follows:  
 
-    var OFPM_URL = "http://<your_ip_address>:18080/ofpm";  
+    var OFPM_URL = "http://<of-patch_manager_address>:18080/ofpm";  
 
 Note:  
-*\<your_ip_address\>* depends on the environment.
+*\<of-patch_manager_address\>* depends on the environment.
 
 ####Operation check
 
