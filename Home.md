@@ -39,13 +39,15 @@ For details, please refer to the following installation pages.
 
 ##API Reference
 
-* [[Device_mng]]
-* [[Devicename]]
-* [[Port]]
-* [[Portname]]
-* [[Connectedport]]
-* [[Logicaltopology]]
-* [[Setflow]]
-* [[Initflow]]
-* [[Connect]]
-* [[Disconnect]]
+|API Name|Description|
+|---|---|
+|[[Device_mng]]|Create device, Readout device list|
+|[[Devicename]]|Get device information, Update device list|
+|[[Port]]|Create port|
+|[[Portname]]|Delete port|
+|[[Logicaltopology]]|Update topology, Delete topology|
+|[[Connectedport]]|Get connected port information|
+|[[Setflow]]|Set flow|
+|[[Initflow]]|Set init flow|
+|[[Connect]]|Connect physical link|
+|[[Disconnect]]|Disconnect physical link|
