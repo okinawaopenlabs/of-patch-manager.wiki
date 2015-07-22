@@ -35,7 +35,7 @@ For details, please refer to the following installation pages.
 ##Getting Started
 
 * [[OF Patch tutorial]]
-* * [[Install yourself]]  
+  * [[Install yourself]]  
 
 ##API Reference
 
