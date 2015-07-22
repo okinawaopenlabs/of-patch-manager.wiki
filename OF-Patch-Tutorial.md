@@ -27,6 +27,7 @@ If you install yourself, please refer to following page(not use this VM image).
 
 ##Verification
 
+Please connecto to VM via SSH.  
 Just before, you should final check the following item:  
 
 * Modify config file
