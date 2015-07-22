@@ -13,7 +13,7 @@ VM image that has finished installation of OF-Patch can be found here.
 * [Virtual Machine Image(tar.gz)](https://sourceforge.net/projects/of-patch/files/vmimage/)  
 
 _Important:_  
-* For this VM image, the user name is 'ofpacth' with password 'ofpacth'.  
+* For this VM image, the user name is 'ofpatch' with password 'ofpatch'.  
 * This can be import into virtualbox.  
 When you import this VM image, "Network" configuration is as follows:
 
