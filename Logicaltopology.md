@@ -113,16 +113,17 @@
 |　nodes|||
 |　　ports|||
 |　　　ofpPortLink|||
-|　　　　deviceName|||
-|　　　　portname|||
-|　　　　portNumber|||
-|　　　portname|||
-|　　　portNumber|||
-|　　deviceName|||
-|　　deviceType|||
+|　　　　deviceName|Leafのデバイス名||
+|　　　　portname|Leafのポート名||
+|　　　　portNumber|Leafのポート番号||
+|　　　portname|ポート名||
+|　　　portNumber|ポート番号||
+|　　deviceName|デバイス名||
+|　　deviceType|デバイスタイプ||
 |　links|||
-|　　deviceName|||
-|　　portNumber|||
+|　　deviceName|デバイス名||
+|　　portName|ポート名||
+|　　portNumber|ポート番号||
 |status|HTTPステータスコード||
 |message|HTTPメッセージ|エラーメッセージが格納される。|
 
