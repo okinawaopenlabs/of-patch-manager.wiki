@@ -53,4 +53,6 @@ For details, please refer to the following installation pages.
 |[[Connect]]|Connect physical link|
 |[[Disconnect]]|Disconnect physical link|
 
-- - -
+##Support
+If you have any questions or comments, please feel free to contact us:  
+of-patch@okinawaopenlabs.org  
