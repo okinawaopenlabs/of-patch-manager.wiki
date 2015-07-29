@@ -6,6 +6,7 @@
 
     sudo apt-get install python-pip  
     sudo apt-get install libxml2-dev libxslt-dev python-dev zlib1g-dev  
+    sudo apt-get install python-oslo.config  
 
 ####Install ryu  
 
