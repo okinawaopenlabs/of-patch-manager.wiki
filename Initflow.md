@@ -2,7 +2,7 @@
 
 - - -
 #####URI  
-`http://<OF-Patch Manager IP address>:<port>/ofpm/device_mng/initFlow`
+`http://<OF-Patch Manager IP address>:<port>/ofpm/logical_topology/initFlow`
 
 * * *
 #####Method
@@ -19,7 +19,7 @@
 
 * * *
 #####Request sample（POST）
-`http://127.0.0.1:18080/ofpm/device_mng/initFlow`　　	
+`http://127.0.0.1:18080/ofpm/logical_topology/initFlow`　　	
 
     {  
         'datapathId': '5e3e089e0161649a'  
