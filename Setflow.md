@@ -2,7 +2,7 @@
 
 - - -
 #####URI  
-`http://<OF-Patch Manager IP address>:<port>/ofpm/device_mng/setFlow`  
+`http://<OF-Patch Manager IP address>:<port>/ofpm/logical_topology/setFlow`  
 
 * * *
 #####Method
@@ -22,7 +22,7 @@
 
 * * *
 #####Request sample（POST）
-`http://127.0.0.1:18080/ofpm/device_mng/setFlow`
+`http://127.0.0.1:18080/ofpm/logical_topology/setFlow`
 
     {			
        'dpid': '5e3e089e0161649a'			
