@@ -2,7 +2,7 @@
 
 - - -
 #####URI  
-`http://<OF-Patch Manager IP address>:<port>/ofpm/device_mng/disconnect`  
+`http://<OF-Patch Manager IP address>:<port>/ofpm/physical_topology/disconnect`  
 
 * * *
 #####Method
@@ -29,7 +29,7 @@
 * * *
 #####Request sample（POST）
 
-`http://127.0.0.1:18080/ofpm/device_mng/disconnect`  
+`http://127.0.0.1:18080/ofpm/physical_topology/disconnect`  
 
     {  
         links:[  
