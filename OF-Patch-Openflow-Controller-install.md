@@ -1,3 +1,6 @@
+_Note:_  
+OF-Patch OpenFlow Controller should be installed after OF-Patch Manager install. 
+
 * * *
 
 ##Prerequisites
