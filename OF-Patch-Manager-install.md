@@ -136,9 +136,9 @@ Modify "000-default.conf" as follows:
 
 Edit as follows:  
     
-    DocumentRoot /var/www/html/ofc/ryu/ctrl  
+`DocumentRoot /var/www/html/ofc/ryu/ctrl`  
 
-    sudo service apache2 reload  
+`sudo service apache2 reload`  
 
 ####Modify apache2
 
