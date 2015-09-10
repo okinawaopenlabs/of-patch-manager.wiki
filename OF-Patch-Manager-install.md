@@ -151,7 +151,9 @@ Edit as follows:
 
 Edit as follows:
 
-    #<Connector port="8009" protocol="AJP/1.3" redirectPort="8443" />  
+    <!--  
+    <Connector port="8009" protocol="AJP/1.3" redirectPort="8443" />  
+    -->  
     <Connector port="18009" protocol="AJP/1.3" redirectPort="8443" />  
 
 `sudo service tomcat7 restart`  
